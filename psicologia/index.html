@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clínica Aurora Interior | Psicologia</title>
+  <meta name="description" content="Site interativo para serviço de psicologia com explicações, acolhimento e agendamento." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="cursor-light" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="../"><span>✦</span> Aurora Interior</a>
+    <nav>
+      <a href="#caminho">Caminho</a><a href="#explicacoes">Explicações</a><a href="#respirar">Respirar</a><a href="#agendar">Agendar</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="pill">Psicologia com acolhimento, clareza e presença</span>
+        <h1>Um espaço seguro para entender emoções, reconstruir caminhos e cuidar de si.</h1>
+        <p>Experiência interativa para apresentar um serviço de psicologia de forma ética, humana e visual. A pessoa entra no site, entende como funciona o atendimento e escolhe o próximo passo com leveza.</p>
+        <div class="actions"><a class="btn primary" href="#agendar">Quero conversar</a><a class="btn ghost" href="#caminho">Explorar história</a></div>
+      </div>
+      <figure class="hero-card tilt"><img src="../assets/psicologia-hero.svg" alt="Ilustração de acolhimento psicológico" /><figcaption>Mova o mouse: a luz acompanha sua navegação.</figcaption></figure>
+    </section>
+
+    <section id="caminho" class="story section-card">
+      <div class="section-title"><span>01</span><h2>Modo história: uma jornada de cuidado</h2></div>
+      <div class="chapters">
+        <button class="chapter active" data-step="0">Entrada</button><button class="chapter" data-step="1">Nomear</button><button class="chapter" data-step="2">Compreender</button><button class="chapter" data-step="3">Construir</button>
+      </div>
+      <article class="story-box" id="storyBox">
+        <h3>Você chega com uma pergunta.</h3>
+        <p>Às vezes é ansiedade, cansaço, tristeza, conflito, medo de decidir ou sensação de estar carregando tudo sozinho. O primeiro passo é ter um lugar para falar sem julgamento.</p>
+      </article>
+    </section>
+
+    <section id="explicacoes" class="grid two">
+      <div class="section-card">
+        <div class="section-title"><span>02</span><h2>O que a psicoterapia pode ajudar a organizar?</h2></div>
+        <div class="accordion">
+          <button>Ansiedade e preocupação excessiva</button><p>Ajuda a observar gatilhos, pensamentos automáticos, corpo e rotina para construir formas mais saudáveis de lidar com o dia a dia.</p>
+          <button>Relacionamentos e limites</button><p>Trabalha comunicação, autoestima, vínculos, conflitos, escolhas e construção de limites pessoais.</p>
+          <button>Autoconhecimento e decisões</button><p>Favorece clareza sobre valores, desejos, padrões repetidos e caminhos possíveis.</p>
+        </div>
+      </div>
+      <div class="section-card image-panel tilt"><img src="../assets/psicologia-mapa.svg" alt="Mapa emocional ilustrado" /></div>
+    </section>
+
+    <section id="respirar" class="grid two breathe-area">
+      <div class="section-card">
+        <div class="section-title"><span>03</span><h2>Mini experiência: respiração guiada</h2></div>
+        <p>Uma ferramenta visual simples para demonstrar cuidado interativo no site. Não substitui acompanhamento profissional.</p>
+        <button class="btn primary" id="breathBtn">Iniciar experiência</button>
+      </div>
+      <div class="breath-card section-card">
+        <div class="breath-circle" id="breathCircle"><span id="breathText">Pausar</span></div>
+      </div>
+    </section>
+
+    <section class="section-card mood">
+      <div class="section-title"><span>04</span><h2>Escolha como você chega hoje</h2></div>
+      <div class="mood-grid">
+        <button data-mood="ansioso">Ansioso(a)</button><button data-mood="cansado">Cansado(a)</button><button data-mood="confuso">Confuso(a)</button><button data-mood="esperançoso">Esperançoso(a)</button>
+      </div>
+      <p id="moodResult">Clique em uma opção para receber uma mensagem de acolhimento.</p>
+    </section>
+
+    <section id="agendar" class="section-card contact">
+      <div><span class="pill">Agendamento</span><h2>Transforme visitantes em contatos</h2><p>Troque os dados abaixo pelo WhatsApp, Instagram e endereço do profissional. O formulário está pronto para ser conectado a um backend ou serviço de formulário.</p></div>
+      <form onsubmit="event.preventDefault(); document.querySelector('#sent').textContent='Mensagem simulada enviada. Conecte o formulário a um backend para funcionar de verdade.';">
+        <input required placeholder="Nome" /><input required placeholder="WhatsApp" /><select><option>Primeira conversa</option><option>Atendimento online</option><option>Atendimento presencial</option></select><textarea placeholder="Conte brevemente o que procura"></textarea><button class="btn primary">Enviar pedido</button><small id="sent"></small>
+      </form>
+    </section>
+  </main>
+  <footer>Este site é um modelo comercial. Não promete cura, diagnóstico ou resultado. Em situação de crise ou risco imediato, procure atendimento de emergência da sua região.</footer>
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-label="Mapa emocional ilustrado">
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#183a5a"/><stop offset="1" stop-color="#07111c"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#77f8d4"/><stop offset="1" stop-color="#8394ff"/></linearGradient></defs>
+<rect width="1400" height="900" rx="70" fill="url(#a)"/>
+<path d="M186 710C305 437 485 330 707 389c192 51 304-23 417-146 62-67 128-93 202-75v590H186Z" fill="#173047"/>
+<g stroke="#77f8d4" stroke-width="5" fill="none" opacity=".42"><path d="M180 620C320 480 420 520 540 420S800 300 980 390s250 20 330-80"/><path d="M180 720c170-140 320-100 430-240s290-130 440-40 210 40 300-60"/></g>
+<g fill="url(#b)"><circle cx="355" cy="530" r="26"/><circle cx="612" cy="412" r="22"/><circle cx="886" cy="415" r="31"/><circle cx="1118" cy="325" r="24"/></g>
+<g fill="#fff" opacity=".9" font-family="Inter,Arial" font-size="34" font-weight="700"><text x="90" y="130">Mapa emocional</text><text x="320" y="610" font-size="22">nomear</text><text x="575" y="485" font-size="22">acolher</text><text x="845" y="505" font-size="22">compreender</text><text x="1080" y="405" font-size="22">agir</text></g>
+</svg>

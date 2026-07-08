@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PrimeLar | Corretora de Imóveis</title>
+  <meta name="description" content="Site interativo para corretora de imóveis com renders, filtros, simulação e atendimento por WhatsApp." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"></div>
+  <header class="nav"><a href="../" class="logo">PrimeLar<span>.</span></a><nav><a href="#imoveis">Imóveis</a><a href="#simular">Simular</a><a href="#tour">Tour</a><a href="#contato">Contato</a></nav></header>
+  <main>
+    <section class="hero">
+      <div>
+        <span class="tag">Corretora premium para imóveis residenciais</span>
+        <h1>Encontre o imóvel certo com uma experiência visual, rápida e interativa.</h1>
+        <p>Modelo de site para corretora de imóveis com imagens tipo render, filtros, cards animados, simulação de entrada e chamada direta para WhatsApp.</p>
+        <div class="actions"><a href="#imoveis" class="btn primary">Ver imóveis</a><a href="#simular" class="btn">Simular compra</a></div>
+      </div>
+      <div class="showcase tilt"><img src="../assets/imovel-casa.svg" alt="Render vetorial de casa moderna"><div class="floating"><strong>Casa moderna</strong><span>3 suítes • área gourmet • garagem</span></div></div>
+    </section>
+
+    <section class="stats">
+      <div><b>+120</b><span>imóveis cadastrados</span></div><div><b>24h</b><span>resposta rápida</span></div><div><b>360°</b><span>tour visual</span></div><div><b>100%</b><span>responsivo</span></div>
+    </section>
+
+    <section id="imoveis" class="section">
+      <div class="section-head"><span class="tag">Catálogo</span><h2>Imóveis em destaque</h2><p>Filtre por tipo. Troque os dados por imóveis reais da corretora.</p></div>
+      <div class="filters"><button class="active" data-filter="todos">Todos</button><button data-filter="casa">Casas</button><button data-filter="apartamento">Apartamentos</button><button data-filter="alto">Alto padrão</button></div>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section id="tour" class="section tour">
+      <div class="tour-visual"><img id="tourImg" src="../assets/imovel-interior.svg" alt="Tour visual de imóvel"></div>
+      <div class="tour-copy"><span class="tag">Tour interativo</span><h2>Mude o ambiente com um clique</h2><p>Mostre sala, fachada, apartamento e área gourmet. A pessoa sente que está visitando antes de falar com o corretor.</p><div class="tour-buttons"><button data-img="../assets/imovel-interior.svg">Sala</button><button data-img="../assets/imovel-casa.svg">Casa</button><button data-img="../assets/imovel-apartamento.svg">Apartamento</button></div></div>
+    </section>
+
+    <section id="simular" class="section simulator">
+      <div><span class="tag">Simulação</span><h2>Calculadora simples de entrada</h2><p>Ferramenta comercial para aumentar contatos qualificados. A simulação é apenas estimativa visual.</p></div>
+      <div class="calc">
+        <label>Valor do imóvel <input id="valor" type="range" min="120000" max="1200000" step="10000" value="380000"></label>
+        <label>Entrada desejada <input id="entrada" type="range" min="5" max="60" step="1" value="20"></label>
+        <div class="result" id="result"></div>
+      </div>
+    </section>
+
+    <section id="contato" class="section lead">
+      <div><span class="tag">Captação</span><h2>Receba leads interessados</h2><p>Conecte este formulário ao WhatsApp, RD Station, Google Sheets, Supabase ou outro sistema.</p></div>
+      <form onsubmit="event.preventDefault(); document.querySelector('#sent').textContent='Lead simulado. Conecte o formulário para receber contatos reais.'">
+        <input placeholder="Nome" required><input placeholder="WhatsApp" required><select><option>Quero comprar</option><option>Quero alugar</option><option>Quero vender meu imóvel</option></select><textarea placeholder="Tipo de imóvel e bairro desejado"></textarea><button class="btn primary">Chamar corretor</button><small id="sent"></small>
+      </form>
+    </section>
+  </main>
+  <footer>Modelo demonstrativo para corretoras. Substitua imagens, CRECI, endereço, dados legais e imóveis por informações reais.</footer>
+  <script src="./script.js"></script>
+</body>
+</html>

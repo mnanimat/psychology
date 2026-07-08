@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MN Sites Locais | Proposta Comercial</title>
+  <meta name="description" content="Site-proposta interativo para vender criação de sites a negócios locais com alto potencial de compra." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="light" aria-hidden="true"></div>
+  <header><a href="../" class="brand">MN Sites Locais</a><nav><a href="#porque">Por que comprar</a><a href="#demo">Demo</a><a href="#pacotes">Pacotes</a><a href="#proposta">Proposta</a></nav></header>
+  <main>
+    <section class="hero">
+      <div class="copy">
+        <span class="badge">Proposta pronta para vender para negócios locais</span>
+        <h1>Transforme uma loja, clínica, salão ou restaurante em uma vitrine que vende pelo WhatsApp.</h1>
+        <p>Este site foi pensado para você apresentar a proposta a um comércio local com grande chance de compra: quem já vende no Instagram, recebe mensagem no WhatsApp e precisa parecer mais profissional.</p>
+        <div class="actions"><a href="#proposta" class="btn primary">Montar proposta</a><a href="#demo" class="btn">Ver demonstração</a></div>
+      </div>
+      <div class="visual tilt"><img src="../assets/proposta-local.svg" alt="Ilustração de negócio local crescendo online"><div class="badge floating">Site + WhatsApp + catálogo + confiança</div></div>
+    </section>
+
+    <section id="porque" class="section grid3">
+      <article><span>01</span><h3>O cliente encontra rápido</h3><p>Endereço, horário, serviços, fotos e botão de WhatsApp ficam organizados em uma página fácil de compartilhar.</p></article>
+      <article><span>02</span><h3>Passa mais confiança</h3><p>Um site bem feito aumenta a percepção de profissionalismo e diferencia o negócio dos concorrentes informais.</p></article>
+      <article><span>03</span><h3>Vira ferramenta de venda</h3><p>Catálogo, orçamento, perguntas frequentes e prova social ajudam o visitante a tomar decisão.</p></article>
+    </section>
+
+    <section id="demo" class="section demo">
+      <div>
+        <span class="badge">Demo interativa</span><h2>Escolha o tipo de negócio</h2><p>Use esta área durante a venda: clique no segmento e mostre como o site muda para cada cliente.</p>
+        <div class="segments"><button data-seg="clinica">Clínica de estética</button><button data-seg="salao">Salão/barbearia</button><button data-seg="restaurante">Restaurante</button><button data-seg="loja">Loja local</button></div>
+      </div>
+      <aside class="phone" id="phoneDemo"></aside>
+    </section>
+
+    <section class="section calculator">
+      <div><span class="badge">Argumento comercial</span><h2>Mostre o retorno de forma simples</h2><p>Simule quantos contatos extras por mês o site pode ajudar a organizar. É uma estimativa visual para conversa comercial, não promessa de resultado.</p></div>
+      <div class="calc-card"><label>Visitas/mês <input id="visitas" type="range" min="100" max="5000" step="100" value="800"></label><label>Conversão em contato <input id="conv" type="range" min="1" max="15" step="1" value="5"></label><div id="calcResult"></div></div>
+    </section>
+
+    <section id="pacotes" class="section packages">
+      <div class="section-title"><span class="badge">Pacotes</span><h2>Oferta fácil para vender</h2></div>
+      <div class="package-grid">
+        <article><h3>Essencial</h3><b>R$ 497</b><p>Landing page, botões de WhatsApp, fotos, serviços e contato.</p><ul><li>Entrega rápida</li><li>Responsivo</li><li>Hospedagem orientada</li></ul></article>
+        <article class="featured"><h3>Profissional</h3><b>R$ 897</b><p>Site completo com catálogo, perguntas frequentes, animações e proposta visual.</p><ul><li>Melhor custo-benefício</li><li>Mais seções</li><li>Visual premium</li></ul></article>
+        <article><h3>Premium</h3><b>R$ 1.497+</b><p>Site com sistema simples, formulário avançado, páginas extras e integrações.</p><ul><li>Projeto sob medida</li><li>Automações</li><li>Treinamento</li></ul></article>
+      </div>
+    </section>
+
+    <section id="proposta" class="section proposal">
+      <div><span class="badge">Gerador de proposta</span><h2>Crie uma mensagem para enviar ao comércio</h2><p>Preencha o nome do negócio e gere um texto curto para WhatsApp ou Instagram.</p></div>
+      <div class="proposal-box"><input id="biz" placeholder="Nome do negócio. Ex: Clínica Bella Face"><select id="type"><option>clínica de estética</option><option>salão/barbearia</option><option>restaurante/lanchonete</option><option>loja de roupas</option><option>prestador de serviço</option></select><button class="btn primary" id="make">Gerar proposta</button><textarea id="message" readonly></textarea></div>
+    </section>
+  </main>
+  <footer>Modelo de proposta. Ajuste preços, prazos, contrato, formas de pagamento, manutenção e suporte conforme sua realidade.</footer>
+  <script src="./script.js"></script>
+</body>
+</html>
